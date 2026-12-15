@@ -3,7 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Spaetial',
-  description: 'Immersive soundworks and studio',
+  description: "Studio de design sonore spatialisé. Expériences d'écoute immersives.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

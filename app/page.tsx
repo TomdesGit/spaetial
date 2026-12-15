@@ -57,8 +57,8 @@ export default function Home() {
       <div className="landing__overlay" />
 
       <div className="landing__content">
-        <div className="logo logo--svg">
-          <img src="/logo-spaetial.svg" alt="Spaetial logo" className="logo__img" />
+        <div className="logo logo--svg" data-nosnippet="true">
+          <img src="/logo-spaetial.svg" alt="Spaetial" className="logo__img" />
         </div>
         <h1>Studio de design sonore spatialisé<br/>
         Expériences d'écoute immersives</h1>
