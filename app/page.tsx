@@ -12,17 +12,22 @@ export default function Home() {
       return;
     }
 
+    let active = true;
     const playVideo = async () => {
       try {
         await video.play();
-        setVideoFailed(false);
       } catch {
-        setVideoFailed(true);
+        if (active) {
+          setVideoFailed(true);
+        }
       }
     };
 
     // Try autoplay once. If it fails, display the fallback image permanently.
     playVideo();
+    return () => {
+      active = false;
+    };
   }, []);
 
   return (
@@ -37,8 +42,10 @@ export default function Home() {
         preload="auto"
         poster="/spaetial-hero-fallback.jpg"
         controls={false}
+        aria-hidden="true"
+        onError={() => setVideoFailed(true)}
       >
-        <source src="/spætial-hero.mp4" type="video/mp4" />
+        <source src="/spætial-hero.mp4" type="video/mp4" onError={() => setVideoFailed(true)} />
       </video>
 
       {videoFailed && (

@@ -44,9 +44,9 @@ body {
 
 .landing {
   position: relative;
-  width: 100vw;
-  height: 100dvh;
-  overflow: hidden;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -102,7 +102,8 @@ h1 {
   position: relative;
   z-index: 1;
   text-align: center;
-  padding: 0 1.25rem;
+  width: 100%;
+  padding: 1.25rem;
   display: flex;
   flex-flow: column;
   justify-content: center;
@@ -111,9 +112,11 @@ h1 {
 
 .logo {
   width: 22rem;
+  max-width: 100%;
 }
 
 .logo__img {
+    width: 100%;
     max-width: 13.6rem;
     height: auto;
     margin-bottom: 0.5rem;
